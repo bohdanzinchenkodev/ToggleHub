@@ -2,7 +2,6 @@
 
 A modern, full-stack feature flag management platform built with .NET 9 and React. ToggleHub provides a comprehensive solution for managing feature flags across organizations, projects, and environments with advanced rule-based targeting and real-time evaluation.
 
-🌐 **Live Demo**: [https://toggle-hub.com/](https://toggle-hub.com/)
 
 ## 🚀 Features
 
